@@ -1,0 +1,9 @@
+__TOC__
+
+=  DISCLAIMER  =
+
+Hi, I'm Guilherme G. Piccoli - I'm a Linux developer. This page was created in order to store some notes about stuff I learned (sometimes in a hard way), so hopefully documenting things here can help other people to learn through some shortcuts.
+
+I cannot guarantee the accuracy/correctness/"updateness" of anything on this page - use with '''caution'''!
+
+If anything is wrong or if you have suggestions, please drop a message and let me know!
