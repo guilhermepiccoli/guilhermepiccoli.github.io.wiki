@@ -7,3 +7,5 @@ Hi, I'm Guilherme G. Piccoli, a Linux developer working mostly in kernel and low
 I cannot guarantee the accuracy / correctness / "updateness" of anything on this page - use with '''caution'''!
 
 If anything is wrong or if you have suggestions, please drop a message and let me know.
+
+'''No opinions nor anything in this page reflects the opinions and/or views of my employer - it's all by me (with some suggestions / hints from other folks, mentioned in the text and obviously not representing in any way the views of their employers too).'''
