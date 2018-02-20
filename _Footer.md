@@ -1,0 +1,1 @@
+No opinions nor anything in this page reflects the opinions and/or views of my employer - it's all by me (with some suggestions / hints from other folks, mentioned in the text and obviously not representing in any way the views of their employers too).
